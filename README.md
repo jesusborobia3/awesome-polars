@@ -239,6 +239,7 @@ You can also try to [Polars plugins Cookiecutter](https://github.com/MarcoGorell
 - [polars-row-collector](https://github.com/DeflateAwning/polars-row-collector) - Facade to collect rows one-by-one into a Polars DataFrame with minimal overhead by [@DeflateAwning](https://github.com/DeflateAwning).
 - [polars-map](https://github.com/hafacc/polars-map) - Polars extension that provids a Map extension type and functions by [@hafacc](https://github.com/hafacc).
 - [polars-telemetry](https://github.com/jan-krueger/polars-telemetry) - Python package that profiles Polars queries: per-node timings and row counts, both plans in a browser viewer, findings on what slows a query down, and export to OpenTelemetry or DogStatsD by [@jan-krueger](https://github.com/jan-krueger).
+- [polars2-check](https://github.com/jesusborobia3/polars2-check) - Command-line tool and GitHub Action that finds Python code that breaks, or silently gives other results, on Polars 2 by [@jesusborobia3](https://github.com/jesusborobia3).
 
 #### Statistics / Analytics
 - [polars_kde](https://github.com/schemaitat/polars_kde) - Polars plugin for kernel density estimation by @schemaitat.
